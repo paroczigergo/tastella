@@ -51,6 +51,11 @@ footer { padding: 0; width: calc(100% - 48px); max-width: calc(var(--wide) - 48p
   box-shadow: 0 3px 0 var(--cap-side); font-size: 15px; font-weight: 600; text-decoration: none; white-space: nowrap;
 }
 a.cap:active { transform: translateY(3px); box-shadow: none; }
+/* Buy Me a Coffee: its cup and its yellow, the same on a dark page. */
+.bmc { --cap: #ffdd00; --cap-side: #c9a400; --ink: #0d0c22; display: inline-flex; align-items: center; gap: 8px; }
+.bmc img { display: block; }
+.bmc .short { display: none; }
+.bar .bmc { margin-left: auto; }
 
 /* The keyboard as the app draws it, under the text being typed. */
 .tray { width: 100%; max-width: 413px; margin: 0; border-radius: 26px; background: var(--tray); padding: 10px; }
@@ -112,3 +117,9 @@ footer span { margin-left: auto; color: var(--soft); }
   .tray { margin: 0 auto; }
   footer span { margin-left: 0; width: 100%; }
 }
+@media (max-width: 520px) {
+  .bar { gap: 10px; }
+  .bmc .long { display: none; }
+  .bmc .short { display: inline; }
+}
+@media (max-width: 350px) { .bmc .short { display: none; } }
